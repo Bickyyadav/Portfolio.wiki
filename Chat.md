@@ -1,0 +1,3 @@
+This is chat page... Kindly chat on this page... 
+1. Notify on what page you are working on.
+2. Kindly let us know when you had pushed the code... and let us know that (it is ready to pull for the other contributors members also.)
